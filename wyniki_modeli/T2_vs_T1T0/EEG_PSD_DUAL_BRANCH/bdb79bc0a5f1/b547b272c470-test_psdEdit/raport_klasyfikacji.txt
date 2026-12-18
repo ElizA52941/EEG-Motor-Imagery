@@ -1,0 +1,8 @@
+                         precision    recall  f1-score   support
+
+Lewa dłoń lub spoczynek       0.86      0.64      0.74      2627
+             Prawa dłoń       0.40      0.70      0.51       907
+
+               accuracy                           0.66      3534
+              macro avg       0.63      0.67      0.62      3534
+           weighted avg       0.74      0.66      0.68      3534

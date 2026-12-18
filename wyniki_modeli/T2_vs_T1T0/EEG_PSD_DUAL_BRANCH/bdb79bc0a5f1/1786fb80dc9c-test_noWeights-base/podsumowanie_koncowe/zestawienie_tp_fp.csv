@@ -1,0 +1,3 @@
+,TP lewa/spocz.,FP lewa/spocz.,TP prawa,FP prawa,czułość lewa/spocz.,czułość prawa,balanced accuracy
+bieżąca reguła: Youden + centrowanie per osoba,1510,202,705,1117,0.5748,0.7773,0.676
+"porównanie: stały próg 0,5",2304,661,246,323,0.877,0.2712,0.5741
