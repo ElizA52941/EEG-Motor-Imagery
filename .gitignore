@@ -11,3 +11,5 @@
 # Pliki tymczasowe
 .ipynb_checkpoints/
 __pycache__/
+
+/wyniki_modeli/T2_vs_T1T0/RIEMANN_TS_LR/**/**/foldy/

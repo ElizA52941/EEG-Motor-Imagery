@@ -1,0 +1,4 @@
+wariant,TP lewa/spocz.,FP lewa/spocz.,TP prawa,FP prawa,czułość lewa/spocz.,czułość prawa,BA (wszystkie epoki),BA średnio po osobach,BA CI95 ±
+"stały próg 0,5 (wynik treningu)",13796,4509,385,771,0.9471,0.0787,0.5129,0.5139,0.006
+Youden z innych osób,7708,1697,3197,6859,0.5291,0.6532,0.5912,0.5928,0.0125
+Youden z innych osób + centrowanie per osoba,8519,1763,3131,6048,0.5848,0.6398,0.6123,0.6123,0.0131

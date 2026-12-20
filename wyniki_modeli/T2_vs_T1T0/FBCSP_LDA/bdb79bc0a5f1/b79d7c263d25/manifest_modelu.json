@@ -1,0 +1,78 @@
+{
+  "experiment_id": "b79d7c263d25",
+  "model": "FBCSP_LDA",
+  "dataset_id": "bdb79bc0a5f1",
+  "data_manifest_relative_path": "../../../../dane_eegmmidb/zestawy/bdb79bc0a5f1/manifest.json",
+  "config": {
+    "model": "FBCSP_LDA",
+    "dataset_id": "bdb79bc0a5f1",
+    "bands_hz": [
+      [
+        8,
+        12
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        20,
+        24
+      ],
+      [
+        24,
+        28
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "filter_type": "cheby2_sos",
+    "filter_order": 4,
+    "filter_stop_attenuation_db": 30,
+    "filter_zero_phase": true,
+    "filter_on_already_epoched_data": true,
+    "n_csp_per_band": 4,
+    "csp_reg": null,
+    "csp_log": true,
+    "csp_norm_trace": false,
+    "csp_cov_est": "concat",
+    "csp_rank": 63,
+    "feature_selection": "MIBIF_select_k_best_mutual_info_classif",
+    "n_selected_features": 8,
+    "mutual_information_random_state": 42,
+    "threshold": {
+      "rule": "fixed",
+      "score": "probability",
+      "center_by_subject": false,
+      "selected_on": "validation_subjects"
+    },
+    "default_threshold": 0.5,
+    "min_validation_recall": 0.2,
+    "min_validation_positives": 3,
+    "refit_on_all_non_test": true,
+    "positive_label": 2,
+    "save_models": true,
+    "fit_method": "class covariances and features from cached per-epoch band X·Xᵀ (identical to original pipeline)",
+    "versions": {
+      "python": "3.11.8",
+      "mne": "1.9.0",
+      "sklearn": "1.3.2",
+      "numpy": "1.24.3",
+      "scipy": "1.13.0"
+    }
+  },
+  "n_folds_expected": 109,
+  "model_file_pattern": "modele/S{subject:03d}.joblib",
+  "results": {
+    "per_subject": "wyniki_per_subject.csv",
+    "predictions": "predykcje_epok.csv",
+    "assignments": "podzialy_uczestnikow.csv",
+    "selected_features": "wybrane_cechy_fbcsp.csv"
+  }
+}

@@ -1,0 +1,4 @@
+,liczba epok,"stały próg 0,5 (wynik treningu)",Youden z innych osób,Youden z innych osób + centrowanie per osoba
+T0 spoczynek,9617,0.0428,0.4157,0.3393
+T1 lewa dłoń,4950,0.0725,0.578,0.5626
+T2 prawa dłoń,4894,0.0787,0.6532,0.6398
